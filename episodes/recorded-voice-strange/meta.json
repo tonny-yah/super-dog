@@ -1,0 +1,30 @@
+{
+  "slug": "recorded-voice-strange",
+  "title": "Vì sao nghe lại giọng mình thấy lạ?",
+  "topic": "why your own voice sounds strange on a recording",
+  "lang": "vi",
+  "fps": 30,
+  "palette": "tech_circuit",
+  "musicMood": "curious_science",
+  "tts": {
+    "enabled": true,
+    "voice": "Hải Đăng",
+    "speed": 1.0,
+    "refAudio": null
+  },
+  "shortCopy": {
+    "caption": "Nghe lại tin nhắn thoại của mình mà muốn xóa luôn? Lý do nằm trong hộp sọ của bạn đó!",
+    "hashtags": [
+      "#16bit",
+      "#pixelart",
+      "#khoahoc",
+      "#giongnoi",
+      "#ghiam"
+    ]
+  },
+  "thumbnail": {
+    "scene": "phone-hook",
+    "at": 0.9
+  },
+  "createdAt": "2026-12-30"
+}

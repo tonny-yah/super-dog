@@ -1,0 +1,30 @@
+{
+  "slug": "sleep-jerk-falling",
+  "title": "Vì sao thiu thiu ngủ lại giật mình?",
+  "topic": "why your body jerks as you fall asleep",
+  "lang": "vi",
+  "fps": 30,
+  "palette": "medical_anatomy",
+  "musicMood": "curious_science",
+  "tts": {
+    "enabled": true,
+    "voice": "Hải Đăng",
+    "speed": 1.0,
+    "refAudio": null
+  },
+  "shortCopy": {
+    "caption": "Đang thiu thiu thì giật bắn như bước hụt cầu thang? Có thể tới 70% người từng bị. Bạn hay bị lúc nào nhất?",
+    "hashtags": [
+      "#16bit",
+      "#pixelart",
+      "#khoahoc",
+      "#giatminh",
+      "#giacngu"
+    ]
+  },
+  "thumbnail": {
+    "scene": "jolt-hook",
+    "at": 0.95
+  },
+  "createdAt": "2026-12-30"
+}
