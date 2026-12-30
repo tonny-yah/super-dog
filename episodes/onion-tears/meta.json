@@ -1,0 +1,30 @@
+{
+  "slug": "onion-tears",
+  "title": "Vì sao cắt hành lại chảy nước mắt?",
+  "topic": "why cutting onions makes your eyes water",
+  "lang": "vi",
+  "fps": 30,
+  "palette": "chemistry_heat",
+  "musicMood": "curious_science",
+  "tts": {
+    "enabled": true,
+    "voice": "Hải Đăng",
+    "speed": 1.0,
+    "refAudio": null
+  },
+  "shortCopy": {
+    "caption": "Chẳng buồn gì mà cứ cắt hành là khóc? Thử mài dao thật bén rồi cắt chậm lại xem!",
+    "hashtags": [
+      "#16bit",
+      "#pixelart",
+      "#khoahoc",
+      "#nauan",
+      "#cathanh"
+    ]
+  },
+  "thumbnail": {
+    "scene": "onion-hook",
+    "at": 0.9
+  },
+  "createdAt": "2026-12-30"
+}

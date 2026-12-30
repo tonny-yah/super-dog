@@ -1,0 +1,30 @@
+{
+  "slug": "brain-freeze",
+  "title": "Vì sao ăn kem lại buốt lên óc?",
+  "topic": "why eating ice cream fast gives you brain freeze",
+  "lang": "vi",
+  "fps": 30,
+  "palette": "medical_anatomy",
+  "musicMood": "curious_science",
+  "tts": {
+    "enabled": true,
+    "voice": "Hải Đăng",
+    "speed": 1.0,
+    "refAudio": null
+  },
+  "shortCopy": {
+    "caption": "Ăn kem vội một chút mà buốt tới óc? Não không hề bị đông đâu! Bạn chữa buốt óc kiểu gì?",
+    "hashtags": [
+      "#16bit",
+      "#pixelart",
+      "#khoahoc",
+      "#ankem",
+      "#buotoc"
+    ]
+  },
+  "thumbnail": {
+    "scene": "freeze-hook",
+    "at": 0.9
+  },
+  "createdAt": "2026-12-30"
+}
